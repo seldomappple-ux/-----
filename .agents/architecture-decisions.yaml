@@ -1,0 +1,13 @@
+decisions:
+  - id: ADR-0001
+    title: Minimal governance footprint
+    status: active
+    summary: Only the governance engine, .agents source tree, and the root AGENTS.md entrypoint are kept by default.
+  - id: ADR-0002
+    title: Comparison-first repository structure
+    status: active
+    summary: Governance exists to support evaluating infinite canvas solutions, not to dominate the repository layout.
+  - id: ADR-0003
+    title: Adapter outputs stay opt-in
+    status: active
+    summary: Additional adapter files are disabled unless the repo later chooses to support a specific tool explicitly.

@@ -1,0 +1,9 @@
+managed_by: vibe-governance 1.2.1
+upstream_repo: https://github.com/example/vibe-governance
+upstream_version: 1.2.1
+upstream_published_at: '2026-04-01T00:00:00Z'
+files:
+- path: .agents/PROGRESS.md
+  checksum: d9c857c397072eb509c5d63e257a6239b920de8225e38ebbb2b83f33015414eb
+- path: AGENTS.md
+  checksum: e9ac2b1e96d4fa7806539bf0a05304f46a690fec10d7b13320db6cff6ed4a084
